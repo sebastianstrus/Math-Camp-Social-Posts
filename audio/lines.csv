@@ -1,0 +1,23 @@
+file,text
+hooks/hook_1.mp3,Can you solve this?
+hooks/hook_2.mp3,Quick puzzle!
+hooks/hook_3.mp3,Think fast!
+instructions/magic_square_1.mp3,Every line adds up to the same number.
+instructions/magic_square_2.mp3,Fill in the magic square!
+instructions/fruit_equations_1.mp3,Find each fruit. Watch the last line!
+instructions/fruit_equations_2.mp3,What is each fruit worth?
+instructions/number_pyramid_1.mp3,Each block is the sum of the two below.
+instructions/number_pyramid_2.mp3,What's at the top of the pyramid?
+instructions/sequence_1.mp3,What number comes next?
+instructions/sequence_2.mp3,Find the pattern!
+instructions/balance_scales_1.mp3,What goes on the last scale?
+instructions/balance_scales_2.mp3,Every scale is balanced. Find the answer!
+instructions/fraction_quiz_1.mp3,What part is orange?
+instructions/fraction_quiz_2.mp3,"A, B, C or D?"
+instructions/which_false_1.mp3,Only one is wrong. Which one?
+instructions/which_false_2.mp3,"Three are true, one is false!"
+endings/comment_1.mp3,Comment your answer!
+endings/comment_2.mp3,Answer in the comments!
+endings/comment_3.mp3,Follow for daily puzzles!
+endings/app_1.mp3,More puzzles in Math Camp!
+endings/app_2.mp3,Get the Math Camp app!

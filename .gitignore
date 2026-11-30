@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+# Python
+__pycache__/
+# rebuilt automatically from audio/*.mp3
+audio/_cache/
+# logs
+*.log
+# Apple system font: loaded from /System/Library/Fonts, never committed
+*.ttf
